@@ -1,4 +1,4 @@
-# SpendWise: Expense Tracker
+# TracciaSpese: Expense Tracker
 
 A phone app for recording daily expenses, sorting them into categories, searching them and seeing where your money goes.
 
