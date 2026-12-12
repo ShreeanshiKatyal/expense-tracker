@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "Traccia Spese",
+    "slug": "traccia-spese",
+    "scheme": "tracciaspese",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E9F3EE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png"
+      }
+    },
+    "web": {
+      "output": "single",
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": "Traccia Spese uses the camera to scan your bills.",
+          "photosPermission": "Traccia Spese reads bill photos you choose."
+        }
+      ]
+    ]
+  }
+}

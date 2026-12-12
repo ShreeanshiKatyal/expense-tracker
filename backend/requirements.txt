@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+sqlalchemy>=2.0
+psycopg[binary]
+python-dotenv
+pyjwt
+bcrypt
+email-validator
+python-multipart
+rapidocr-onnxruntime
+pillow
+numpy
